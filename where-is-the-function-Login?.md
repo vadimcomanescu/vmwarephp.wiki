@@ -1,0 +1,1 @@
+$session = $this->Login(array('userName' => $userName, 'password' => $password, 'locale' => null));
